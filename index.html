@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tropicália – Movimento Cultural</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Menu de Acessibilidade -->
+  <nav class="acessibilidade" aria-label="Menu de acessibilidade">
+    <button onclick="aumentarFonte()">A+</button>
+    <button onclick="diminuirFonte()">A-</button>
+    <button onclick="toggleContraste()">Alto Contraste</button>
+  </nav>
+
+  <!-- Cabeçalho -->
+  <header>
+    <h1 tabindex="0">Tropicália – Um marco da cultura brasileira</h1>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Início -->
+  <section id="inicio" tabindex="0">
+    <h2>Bem-vindo ao mundo da Tropicália</h2>
+    <p>A Tropicália foi um movimento artístico que revolucionou a música, o teatro e as artes visuais no Brasil na década de 60.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Os_Mutantes_1968.jpg/320px-Os_Mutantes_1968.jpg" alt="Foto do grupo Os Mutantes em apresentação nos anos 60">
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" tabindex="0">
+    <h2>O que foi a Tropicália?</h2>
+    <p>
+      Também chamada de Tropicalismo, a Tropicália misturou elementos da cultura popular brasileira com influências estrangeiras,
+      gerando uma nova forma de expressão artística. Nomes como <strong>Caetano Veloso</strong>, <strong>Gilberto Gil</strong> e <strong>Os Mutantes</strong> 
+      foram grandes representantes.
+    </p>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" tabindex="0">
+    <h2>Artistas e obras</h2>
+    <div class="galeria">
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Caetano_Veloso_2010.jpg" alt="Caetano Veloso se apresentando no palco">
+        <figcaption>Caetano Veloso</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Gilberto_Gil_2009.jpg" alt="Gilberto Gil tocando violão em show">
+        <figcaption>Gilberto Gil</figcaption>
+      </figure>
+      <figure>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Os_Mutantes_2019.jpg" alt="Os Mutantes posando para uma foto promocional">
+        <figcaption>Os Mutantes</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" tabindex="0">
+    <h2>Entre em contato</h2>
+    <form aria-label="Formulário de contato">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>Projeto desenvolvido por Eduardo – Curso Alura ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
